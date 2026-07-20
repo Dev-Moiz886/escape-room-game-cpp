@@ -31,7 +31,6 @@ int main() {
         const int maxAttempts = 1000;
         string playerName;
 
-        
         printLine();
         cout << "Scene: You wake in a low lit room, the door is locked." << endl;
         cout << "You may enter your name or press Enter to continue anonymous." << endl;
@@ -49,11 +48,9 @@ int main() {
         cout << "Instructions: use the menu (enter numbers). Some choices reveal items." << endl;
         printLine();
 
-        
         const int TOTAL_TIME = 300; // 5 minutes
         auto startTime = steady_clock::now(); 
     
-
         //attemps
         while (true) {
             
@@ -70,13 +67,11 @@ int main() {
                  << remaining / 60 << " min "
                  << remaining % 60 << " sec" << endl;
 
-
             attempts++;
             if (attempts > maxAttempts) {
                 cout << "Too many interactions. Ending this attempt for safety." << endl;
                 break;
             }
-
             
             cout << endl;
             cout << "Inventory: Key(" << (hasKey ? "Yes" : "No") << ")  "
@@ -106,7 +101,7 @@ int main() {
                 cout << "Invalid input. Please enter a number between 1 and 11." << endl;
                 continue;
             }
-
+            
             switch (choice) {
                 case 1:
                     printLine();
@@ -337,14 +332,11 @@ int main() {
                     << " | Result: " << (doorUnlocked ? "Escaped" : "Failed") << endl;
             logFile.close();
         }
-
         cout << "\nWould you like to play again? (y/n): ";
         cin >> replay;
         cin.ignore(numeric_limits<streamsize>::max(), '\n');
-
     } 
 
     cout << "\nThank you for playing. Goodbye." << endl;
     return 0;
 }
-
