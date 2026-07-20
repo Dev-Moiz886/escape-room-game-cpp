@@ -90,5 +90,5 @@ g++ main.cpp -o game
 
 Abdul Moiz
 
-BS Computer Science <br>
+BS Computer Science, <br>
 UET Taxila
