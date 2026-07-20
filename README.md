@@ -6,7 +6,6 @@ Escape Room Game is a console-based interactive adventure game developed in C++.
 
 This project demonstrates the fundamentals of C++ programming through an interactive menu-driven application.
 
----
 
 ## Features
 
@@ -19,7 +18,6 @@ This project demonstrates the fundamentals of C++ programming through an interac
 - Replay option
 - Escape room gameplay
 
----
 
 ## Technologies Used
 
@@ -34,7 +32,6 @@ Libraries used:
 - chrono
 - fstream
 
----
 
 ## Concepts Demonstrated
 
@@ -48,7 +45,6 @@ Libraries used:
 - Time Management
 - Menu Driven Programming
 
----
 
 ## How to Run
 
@@ -72,7 +68,6 @@ g++ main.cpp -o game
 ./game
 ```
 
----
 
 ## Future Improvements
 
@@ -84,8 +79,6 @@ g++ main.cpp -o game
 - Sound effects
 - Object-Oriented Programming version
 
----
----
 
 ## Screenshots
 
@@ -95,7 +88,6 @@ Displays the introduction and objective of the game.
 
 ![Game Start](assets/game-start.png)
 
----
 
 ### Inventory
 
@@ -103,7 +95,6 @@ Displays the player's current inventory and collected items.
 
 ![Inventory](assets/inventory.png)
 
----
 
 ### Successful Escape
 
