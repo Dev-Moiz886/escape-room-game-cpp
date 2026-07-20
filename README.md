@@ -85,6 +85,31 @@ g++ main.cpp -o game
 - Object-Oriented Programming version
 
 ---
+---
+
+## Screenshots
+
+### Game Start
+
+Displays the introduction and objective of the game.
+
+![Game Start](assets/game-start.png)
+
+---
+
+### Inventory
+
+Displays the player's current inventory and collected items.
+
+![Inventory](assets/inventory.png)
+
+---
+
+### Successful Escape
+
+Shows the final screen after successfully escaping the room.
+
+![Escaped](assets/escaped.png)
 
 ## Author
 
